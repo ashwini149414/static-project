@@ -1,0 +1,126 @@
+/* MAIN WRAPPER */
+
+  .main-nav {
+  width: 100%;
+  background-color: #00b7b3;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+
+
+/* ------------ TOP BAR ------------ */
+.topbar {
+  background: #16c2b8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.icon {
+  height: 18px;
+}
+
+.location-text {
+  color: #000;
+  font-weight: 500;
+}
+
+/* SEARCH BAR */
+.search-container {
+  display: flex;
+  align-items: center;
+  background: white;
+  width: 40%;
+  padding: 8px 14px;
+  border-radius: 40px;
+}
+
+.search-icon {
+  height: 18px;
+  margin-right: 8px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.signin {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ------------ CATEGORY BAR ------------ */
+.category-bar {
+  background: #0b8378;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+.cat-item {
+  display: flex;
+  align-items: center;
+  color: white;
+  gap: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.cat-item:hover {
+  text-decoration: underline;
+}
+
+.dropdown-parent {
+  position: relative;
+}
+
+/* Netmeds style dropdown */
+.dropdown-big {
+  position: absolute;
+  top: 38px;
+  left: -20px;
+  width: 260px;
+  background: #f8f8f8;
+  padding: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+  z-index: 999;
+}
+
+.dropdown-big p {
+  margin: 0;
+  padding: 12px 20px;
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+}
+
+.dropdown-big p:hover {
+  background: #e9e9e9;
+}

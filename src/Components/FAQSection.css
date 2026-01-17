@@ -1,0 +1,43 @@
+.faq-container {
+  width: 80%;
+  margin: 40px auto;
+}
+
+.faq-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.faq-item {
+  margin-bottom: 25px;
+}
+
+.faq-question {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.faq-answer {
+  font-size: 15px;
+  color: #444;
+}
+
+.netmeds-info-box {
+  display: flex;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.netmeds-logo {
+  width: 150px;
+  margin-right: 20px;
+}
+
+.netmeds-info-text {
+  font-size: 18px;
+  width: 60%;
+  color:black;
+  line-height: 1.5;
+}

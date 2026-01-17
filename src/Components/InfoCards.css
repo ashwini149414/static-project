@@ -1,0 +1,31 @@
+.info-cards {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: #f3faf9;
+}
+
+.info-card {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.info-card img {
+  width: 40px;
+}
+
+.info-card h3 {
+  margin: 10px 0;
+}
+
+.info-card button {
+  margin-top: 10px;
+  background: #24aeb1;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}

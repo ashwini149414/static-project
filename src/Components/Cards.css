@@ -1,0 +1,33 @@
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(5, 200px); /* 🔥 fixed card width */
+  gap: 40px;                               /* proper gap */
+  padding: 20px 40px;
+  justify-content: start;                  /* 🔥 left align */
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 190px;
+  height: 180px;
+  background: #fdeef4;
+  padding: 15px;
+  border-radius: 22px;
+  object-fit: contain;
+}
+
+.card h4 {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}

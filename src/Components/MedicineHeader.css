@@ -1,0 +1,35 @@
+.med-header{
+  max-width:1100px;
+  margin:32px auto;
+  padding:0 20px;
+   margin-top: 140px;
+   margin-left:100px;
+}
+
+.med-breadcrumb{
+  font-size:14px;
+  color:#6b6b6b;
+  margin-bottom:10px;
+}
+
+.med-breadcrumb a{
+  color:#10707f;
+  text-decoration:none;
+}
+
+.med-sep{
+  margin:0 8px;
+  color:#6b6b6b;
+}
+
+.med-title{
+  font-size:28px;
+  font-weight:700;
+  margin:6px 0 12px;
+}
+
+.med-desc{
+  font-size:15px;
+  max-width:900px;
+  margin:0;
+}
